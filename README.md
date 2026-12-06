@@ -1,1 +1,1 @@
-﻿[Realtime Weather App](https://github.com/aruman26/realtime-weather-app)
+﻿[Realtime Weather App](https://aruman26.github.io/realtime-weather-app/)
